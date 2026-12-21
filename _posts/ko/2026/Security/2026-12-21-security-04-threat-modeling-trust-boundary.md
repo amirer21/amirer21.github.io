@@ -1,5 +1,5 @@
 ---
-title: "[CVE 연구 04] 신뢰 경계와 위협 모델링 — STRIDE로 백엔드 설계 검토하기"
+title: "[웹 보안 기초 04] 신뢰 경계와 위협 모델링 — STRIDE로 백엔드 설계 검토하기"
 author_profile: true
 read_time: true
 comments: true
@@ -9,7 +9,7 @@ categories:
 - Security
 tags:
 - Security
-- CVE
+- WebSecurity
 - STRIDE
 - ThreatModeling
 - TrustBoundary
@@ -19,17 +19,17 @@ toc_sticky: true
 toc_label: 목차
 description: "데이터 흐름도와 STRIDE를 사용해 공격 표면, 신뢰 경계, 보안 통제를 식별하는 위협 모델링 실습입니다."
 article_tag1: Security
-article_tag2: CVE
+article_tag2: WebSecurity
 article_tag3: STRIDE
 article_section: Security
-meta_keywords: "STRIDE, ThreatModeling, TrustBoundary, Architecture, 보안 기초, CVE 연구, 백엔드 보안"
+meta_keywords: "STRIDE, ThreatModeling, TrustBoundary, Architecture, 보안 기초, 백엔드 보안"
 last_modified_at: '2026-12-21 12:00:00 +0900'
 date: '2026-12-21 12:03:00 +0900'
 permalink: /ko/2026/security/security-04-threat-modeling-trust-boundary/
 ---
 
-> **CVE 연구 및 오픈소스 기여 — 1단계 웹 보안 기초, 4/6회차**
-> 이 연재는 공개 취약점과 허가된 로컬 실습을 대상으로, 보안 문제를 분류하고 분석·검증·개선하는 능력을 기르기 위한 학습 자료입니다.
+> **백엔드 개발자를 위한 웹 보안 기초 — 4/5회차**
+> 이 연재는 백엔드 개발자가 웹 보안의 기본 원리를 이해하고, 안전한 시스템을 설계·개발·테스트하는 능력을 기르기 위한 학습 자료입니다.
 
 ## 1. 위협 모델링은 왜 필요한가?
 
@@ -119,11 +119,10 @@ STRIDE는 문제의 분류를 돕지만 어떤 문제가 더 시급한지 자동
 - [OWASP Threat Modeling Cheat Sheet](https://cheatsheetseries.owasp.org/cheatsheets/Threat_Modeling_Cheat_Sheet.html)
 - [OWASP Web Security Testing Guide](https://wstg.owasp.org/)
 
-## 1단계 연재 목차
+## 웹 보안 기초 연재 목차
 
-- [[CVE 연구 01] 정보보안의 기본 원리 — CIA, 취약점, 위협과 위험](/ko/2026/security/security-01-information-security-fundamentals/)
-- [[CVE 연구 02] HTTP와 웹 보안 — 요청·응답, 헤더, 쿠키, 신뢰 경계](/ko/2026/security/security-02-http-web-security/)
-- [[CVE 연구 03] 인증과 인가 — JWT, 세션, RBAC와 객체 접근 제어](/ko/2026/security/security-03-authentication-authorization/)
-- **[CVE 연구 04] 신뢰 경계와 위협 모델링 — STRIDE로 백엔드 설계 검토하기 (현재 글)**
-- [[CVE 연구 05] 인코딩과 암호화 — Hash, Encryption, Signature, TLS의 차이](/ko/2026/security/security-05-encoding-hashing-encryption-signature/)
-- [[CVE 연구 06] CVE, CWE, CVSS, OWASP — 취약점 평가와 오픈소스 기여 방법](/ko/2026/security/security-06-cve-cwe-cvss-owasp/)
+- [[웹 보안 기초 01] 정보보안의 기본 원리 — CIA, 취약점, 위협과 위험](/ko/2026/security/security-01-information-security-fundamentals/)
+- [[웹 보안 기초 02] HTTP와 웹 보안 — 요청·응답, 헤더, 쿠키, 신뢰 경계](/ko/2026/security/security-02-http-web-security/)
+- [[웹 보안 기초 03] 인증과 인가 — JWT, 세션, RBAC와 객체 접근 제어](/ko/2026/security/security-03-authentication-authorization/)
+- **[웹 보안 기초 04] 신뢰 경계와 위협 모델링 — STRIDE로 백엔드 설계 검토하기 (현재 글)**
+- [[웹 보안 기초 05] 인코딩과 암호화 — Hash, Encryption, Signature, TLS의 차이](/ko/2026/security/security-05-encoding-hashing-encryption-signature/)

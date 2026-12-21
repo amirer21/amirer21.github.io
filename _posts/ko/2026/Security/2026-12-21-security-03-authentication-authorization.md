@@ -1,5 +1,5 @@
 ---
-title: "[CVE 연구 03] 인증과 인가 — JWT, 세션, RBAC와 객체 접근 제어"
+title: "[웹 보안 기초 03] 인증과 인가 — JWT, 세션, RBAC와 객체 접근 제어"
 author_profile: true
 read_time: true
 comments: true
@@ -9,7 +9,7 @@ categories:
 - Security
 tags:
 - Security
-- CVE
+- WebSecurity
 - Authentication
 - Authorization
 - JWT
@@ -19,17 +19,17 @@ toc_sticky: true
 toc_label: 목차
 description: "Authentication과 Authorization의 차이를 구분하고 JWT, 세션, 역할 및 소유권 검증을 코드와 테스트로 학습합니다."
 article_tag1: Security
-article_tag2: CVE
+article_tag2: WebSecurity
 article_tag3: Authentication
 article_section: Security
-meta_keywords: "Authentication, Authorization, JWT, RBAC, 보안 기초, CVE 연구, 백엔드 보안"
+meta_keywords: "Authentication, Authorization, JWT, RBAC, 보안 기초, 백엔드 보안"
 last_modified_at: '2026-12-21 12:00:00 +0900'
 date: '2026-12-21 12:02:00 +0900'
 permalink: /ko/2026/security/security-03-authentication-authorization/
 ---
 
-> **CVE 연구 및 오픈소스 기여 — 1단계 웹 보안 기초, 3/6회차**
-> 이 연재는 공개 취약점과 허가된 로컬 실습을 대상으로, 보안 문제를 분류하고 분석·검증·개선하는 능력을 기르기 위한 학습 자료입니다.
+> **백엔드 개발자를 위한 웹 보안 기초 — 3/5회차**
+> 이 연재는 백엔드 개발자가 웹 보안의 기본 원리를 이해하고, 안전한 시스템을 설계·개발·테스트하는 능력을 기르기 위한 학습 자료입니다.
 
 ## 1. 로그인만 하면 안전한가?
 
@@ -127,11 +127,10 @@ print("authorization tests passed")
 - [OWASP Authorization Cheat Sheet](https://cheatsheetseries.owasp.org/cheatsheets/Authorization_Cheat_Sheet.html)
 - [RFC 8725 JWT Best Current Practices](https://www.rfc-editor.org/rfc/rfc8725)
 
-## 1단계 연재 목차
+## 웹 보안 기초 연재 목차
 
-- [[CVE 연구 01] 정보보안의 기본 원리 — CIA, 취약점, 위협과 위험](/ko/2026/security/security-01-information-security-fundamentals/)
-- [[CVE 연구 02] HTTP와 웹 보안 — 요청·응답, 헤더, 쿠키, 신뢰 경계](/ko/2026/security/security-02-http-web-security/)
-- **[CVE 연구 03] 인증과 인가 — JWT, 세션, RBAC와 객체 접근 제어 (현재 글)**
-- [[CVE 연구 04] 신뢰 경계와 위협 모델링 — STRIDE로 백엔드 설계 검토하기](/ko/2026/security/security-04-threat-modeling-trust-boundary/)
-- [[CVE 연구 05] 인코딩과 암호화 — Hash, Encryption, Signature, TLS의 차이](/ko/2026/security/security-05-encoding-hashing-encryption-signature/)
-- [[CVE 연구 06] CVE, CWE, CVSS, OWASP — 취약점 평가와 오픈소스 기여 방법](/ko/2026/security/security-06-cve-cwe-cvss-owasp/)
+- [[웹 보안 기초 01] 정보보안의 기본 원리 — CIA, 취약점, 위협과 위험](/ko/2026/security/security-01-information-security-fundamentals/)
+- [[웹 보안 기초 02] HTTP와 웹 보안 — 요청·응답, 헤더, 쿠키, 신뢰 경계](/ko/2026/security/security-02-http-web-security/)
+- **[웹 보안 기초 03] 인증과 인가 — JWT, 세션, RBAC와 객체 접근 제어 (현재 글)**
+- [[웹 보안 기초 04] 신뢰 경계와 위협 모델링 — STRIDE로 백엔드 설계 검토하기](/ko/2026/security/security-04-threat-modeling-trust-boundary/)
+- [[웹 보안 기초 05] 인코딩과 암호화 — Hash, Encryption, Signature, TLS의 차이](/ko/2026/security/security-05-encoding-hashing-encryption-signature/)
