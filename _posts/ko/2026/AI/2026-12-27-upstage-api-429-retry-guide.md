@@ -5,7 +5,7 @@ date: '2026-12-27 08:11:00 +0900'
 last_modified_at: '2026-12-27 08:11:00 +0900'
 lang: ko
 categories: [AI]
-tags: [Upstage, Solar, API, 429, Rate Limit, 재시도]
+tags: [Upstage, Solar, API, '429', Rate Limit, 재시도]
 author_profile: true
 read_time: true
 comments: true
