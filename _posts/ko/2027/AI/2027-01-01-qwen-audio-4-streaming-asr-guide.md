@@ -4,6 +4,7 @@ description: "Qwen-Audio-4-ASR-Streaming의 실시간 전사와 선택적 화자
 date: '2027-01-01 08:06:00 +0900'
 last_modified_at: '2027-01-01 08:06:00 +0900'
 lang: ko
+permalink: /ko/2027/ai/qwen-audio-4-streaming-asr-guide/
 categories: [AI]
 tags: ['Qwen', '음성 인식', 'ASR', '실시간 자막', '화자 분리']
 author_profile: true
